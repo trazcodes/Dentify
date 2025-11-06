@@ -14,7 +14,7 @@ export default function Home() {
 
       <Header/>
       <Hero/>
-      <HowItWorks/>
+      <HowItWorks/> 
       <WhatToAsk/>
       <PricingSection/>
       <CTA/>
