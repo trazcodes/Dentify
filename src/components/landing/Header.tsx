@@ -1,4 +1,4 @@
-import { SignInButton, SignUpButton } from '@clerk/nextjs'
+import { SignedIn, SignedOut, SignInButton, SignOutButton, SignUpButton } from '@clerk/nextjs'
 import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
@@ -25,6 +25,13 @@ function Header() {
           </div>
 
           <div className="flex items-center gap-3">
+            <SignedIn>
+              <SignOutButton>
+                <Button variant={'ghost'} size={'sm'}>Sign out</Button>
+              </SignOutButton>
+            </SignedIn>
+            <SignedOut>
+
             <SignInButton mode='modal'>
               <Button variant={'ghost'} size={'sm'}>
                 Login
@@ -35,6 +42,7 @@ function Header() {
                 Sign up
               </Button>
             </SignUpButton>
+            </SignedOut>
           </div>
         </div>
 
